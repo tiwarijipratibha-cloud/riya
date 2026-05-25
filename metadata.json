@@ -1,0 +1,6 @@
+{
+  "name": "Full Stack Portfolio",
+  "description": "A premium, futuristic full-stack portfolio website featuring a dynamic admin dashboard, project and blog managers, an interactive AI companion chatbot powered by Gemini, and smooth layout transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
